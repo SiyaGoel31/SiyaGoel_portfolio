@@ -1,0 +1,54 @@
+/* =======================
+   RESET + GLOBAL
+======================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  background: #FAFAFA; /* Updated to match Figma design - very light gray */
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 2rem;
+  width: 100%;
+}
+
+/* =======================
+   TOP BAR
+======================= */
+.top-bar {
+  background: #1a1a1a;
+  color: #fff;
+  padding: 0.5rem 3rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* =======================
+   RESPONSIVE DESIGN
+======================= */
+
+/* Tablets */
+@media (max-width: 992px) {
+  /* Sections alignment */
+  .skills, .projects, .recommendations, .education, #contact, .footer {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+/* Mobiles */
+@media (max-width: 576px) {
+  /* Sections alignment */
+  .skills, .projects, .recommendations, .education, #contact, .footer {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+}

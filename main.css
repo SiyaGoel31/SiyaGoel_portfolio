@@ -1,0 +1,23 @@
+/* =======================
+   MAIN STYLES
+   Import all component styles
+======================= */
+
+/* Reset and Global Styles */
+@import url('reset.css');
+
+/* Component Styles */
+@import url('component_css/navbar.css');
+@import url('component_css/hero.css');
+@import url('component_css/skills.css');
+@import url('component_css/projects.css');
+@import url('component_css/recommendations.css');
+@import url('component_css/education.css');
+@import url('component_css/contact.css');
+@import url('component_css/footer.css');
+
+
+
+
+
+
